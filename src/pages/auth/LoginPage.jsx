@@ -40,7 +40,7 @@ export default function LoginPage() {
       <section className="grid place-items-center bg-[#f3f6f4] px-6">
         <form onSubmit={handleSubmit} className="w-full max-w-md rounded-3xl bg-white p-8 shadow-sm">
           <h2 className="text-2xl font-semibold">Sign in</h2>
-          <p className="mt-1 text-sm text-slate-500">Use a Manager or Admin account.</p>
+          <p className="mt-1 text-sm text-slate-500">Use a Manager or Admin account. The live demo opens as Manager automatically.</p>
           <div className="mt-6 space-y-4">
             <Alert>{error}</Alert>
             <label className="block text-sm font-medium">
