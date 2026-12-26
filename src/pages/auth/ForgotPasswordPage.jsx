@@ -27,7 +27,9 @@ export default function ForgotPasswordPage() {
     <div className="grid min-h-screen place-items-center bg-[#f3f6f4] px-6">
       <form onSubmit={handleSubmit} className="w-full max-w-md rounded-3xl bg-white p-8 shadow-sm">
         <h1 className="text-2xl font-semibold">Forgot password</h1>
-        <p className="mt-1 text-sm text-slate-500">Development returns the reset token in the response.</p>
+        <p className="mt-1 text-sm text-slate-500">
+          This feature is not complete yet. The live app does not send a reset email, and a reset token is not returned.
+        </p>
         <div className="mt-6 space-y-4">
           <Alert>{error}</Alert>
           {result && <Alert tone="success">{result.message}</Alert>}

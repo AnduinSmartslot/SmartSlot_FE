@@ -8,6 +8,10 @@ SmartSlot is an AI-powered team resource allocation system. The Manager enters p
 
 The live demo opens as Manager automatically. The Login page is still available.
 
+Forgot password is not complete. The live app does not send a reset email, and a reset token is not returned.
+
+The LLM explanation is written in English.
+
 ## Branches
 
 - `main`: default GitHub branch

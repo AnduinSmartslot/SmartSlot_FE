@@ -31,6 +31,9 @@ export default function ResetPasswordPage() {
     <div className="grid min-h-screen place-items-center bg-[#f3f6f4] px-6">
       <form onSubmit={handleSubmit} className="w-full max-w-md rounded-3xl bg-white p-8 shadow-sm">
         <h1 className="text-2xl font-semibold">Reset password</h1>
+        <p className="mt-1 text-sm text-slate-500">
+          This feature is not complete yet. A reset email is not sent on the live app.
+        </p>
         <div className="mt-6 space-y-4">
           <Alert>{error}</Alert>
           {done && <Alert tone="success">Password updated. You can sign in with the new password.</Alert>}
